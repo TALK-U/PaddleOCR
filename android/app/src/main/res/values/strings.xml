@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Yupp</string>
+    <string name="error_title">Something went wrong</string>
+    <string name="error_message">We couldn&#39;t load yupp.ai right now. Check your connection and try again.</string>
+    <string name="action_retry">Retry</string>
+    <string name="permission_required_title">Permission needed</string>
+    <string name="permission_camera_mic_rationale">Yupp needs access to your camera and microphone to let you capture photos or join meetings.</string>
+    <string name="permission_location_rationale">Yupp uses your location to show nearby content such as map experiences.</string>
+    <string name="permission_storage_rationale">Storage access is required to save downloads on this device.</string>
+    <string name="dialog_not_now">Not now</string>
+    <string name="dialog_continue">Continue</string>
+    <string name="download_started">Download started… Check notifications for progress.</string>
+    <string name="download_description">Downloading from yupp.ai</string>
+    <string name="permission_denied_toast">Permission denied. Some features may not work.</string>
+    <string name="pull_to_refresh">Pull to refresh</string>
+    <string name="error_retrying">Retrying…</string>
+</resources>
